@@ -1,7 +1,7 @@
 {
   "qq_number": "3201560472",
   "group_number": "1082774175",
-  "updated_at": "2026-12-03T04:52:05+00:00",
+  "updated_at": "2026-12-03T04:52:11+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -14,6 +14,12 @@
       "file": "才不是坏兔子脆脆.bdi",
       "thumb": "才不是坏兔子脆脆.bdi_py_26_light_thumb.png",
       "full": "才不是坏兔子脆脆.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "才不是坏兔子脆脆.bds",
+      "thumb": "才不是坏兔子脆脆.bds_py_26_light_thumb.png",
+      "full": "才不是坏兔子脆脆.bds_py_26_light_thumb.png"
     }
   ]
 }
