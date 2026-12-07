@@ -1,13 +1,19 @@
 {
   "qq_number": "3201560472",
   "group_number": "1082774175",
-  "updated_at": "2026-12-07T06:15:54+00:00",
+  "updated_at": "2026-12-07T06:16:00+00:00",
   "skins": [
     {
       "name": "乐妍底包",
       "file": "骸骨-闷.bds",
       "thumb": "骸骨-闷.bds_py_26_light_thumb.png",
       "full": "骸骨-闷.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "骸骨-脆.bds",
+      "thumb": "骸骨-脆.bds_py_26_light_thumb.png",
+      "full": "骸骨-脆.bds_py_26_light_thumb.png"
     }
   ]
 }
