@@ -1,7 +1,7 @@
 {
   "qq_number": "3201560472",
   "group_number": "1141240775",
-  "updated_at": "2026-12-21T11:00:31+00:00",
+  "updated_at": "2026-12-21T11:00:40+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -20,6 +20,12 @@
       "file": "Love_333-脆.bdi",
       "thumb": "Love_333-脆.bdi_py_26_light_thumb.png",
       "full": "Love_333-脆.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "Love_333-闷.bdi",
+      "thumb": "Love_333-闷.bdi_py_26_light_thumb.png",
+      "full": "Love_333-闷.bdi_py_26_light_thumb.png"
     }
   ]
 }
