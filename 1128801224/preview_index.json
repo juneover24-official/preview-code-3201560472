@@ -1,7 +1,7 @@
 {
   "qq_number": "3201560472",
   "group_number": "1128801224",
-  "updated_at": "2026-12-23T09:41:41+00:00",
+  "updated_at": "2026-12-23T09:42:04+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -20,6 +20,12 @@
       "file": "蕾带兔-闷.bdi",
       "thumb": "蕾带兔-闷.bdi_py_26_light_thumb.png",
       "full": "蕾带兔-闷.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "蕾带兔-脆.bdi",
+      "thumb": "蕾带兔-脆.bdi_py_26_light_thumb.png",
+      "full": "蕾带兔-脆.bdi_py_26_light_thumb.png"
     }
   ]
 }
